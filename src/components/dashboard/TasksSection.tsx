@@ -76,6 +76,7 @@ export function TasksSection() {
             size="sm"
             className="gap-1.5 text-xs text-primary"
             onClick={addTask}
+            disabled={!newTaskLabel.trim()}
           >
             <Plus className="size-4" strokeWidth={2.5} /> Add
           </Button>
